@@ -1,1 +1,104 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Conteúdos | WebAprender</title><meta name="description" content="Explore 15 aulas de HTML, CSS e JavaScript com filtros, favoritos e detalhes em modal."><meta name="author" content="Lirionor Nascimento Guimaraes"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Conteúdos | WebAprender"><meta property="og:description" content="Explore 15 aulas de HTML, CSS e JavaScript com filtros, favoritos e detalhes em modal."><meta property="og:image" content="images/tema-01.svg"><link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles/site.css"></head><body><a href="#conteudo" class="skip">Ir para conteúdo</a><header><nav aria-label="Navegação principal"><a class="brand" href="index.html">Web<span>Aprender</span></a><button id="menu" class="menu" type="button" aria-controls="navlinks" aria-expanded="false">☰ Menu</button><ul class="navlinks" id="navlinks"><li><a href="index.html">Início</a></li><li><a href="conteudos.html" aria-current="page">Conteúdos</a></li><li><a href="pratica.html">Pratique</a></li></ul></nav></header><main id="conteudo"><h1>Biblioteca de conteúdos</h1><p>Explore 15 assuntos. Filtre por tecnologia ou dificuldade e guarde favoritos no seu navegador.</p><section class="controls" aria-label="Filtros da biblioteca"><label class="field">Pesquisar<input type="search" id="busca" placeholder="Ex.: formulários"></label><label class="field">Tecnologia<select id="categoria"><option>Todos</option><option>HTML</option><option>CSS</option><option>JavaScript</option></select></label><label class="field">Nível<select id="nivel"><option>Todos</option><option>Iniciante</option><option>Intermediário</option><option>Avançado</option></select></label></section><p id="total" role="status" aria-live="polite">Carregando conteúdos...</p><section id="cards" class="cards" aria-label="Lista de assuntos"></section><dialog id="detalhes" aria-labelledby="modal-titulo"><div class="modal-head"><h2 id="modal-titulo"></h2><button type="button" class="modal-close" id="fechar-modal">Fechar</button></div><p id="modal-texto"></p></dialog></main><footer><div><p>© <span id="ano"></span> WebAprender • Projeto individual WDD 231</p><p><a href="atribuicoes.html">Atribuições e créditos</a> · <a href="https://github.com/lirionorng-hash/wdd231">Repositório do curso</a></p><p><strong>Vídeo de demonstração:</strong> este link deve ser adicionado pelo estudante após gravar e publicar o vídeo exigido na S06.</p></div></footer><script type="module" src="scripts/common.js"></script><script type="module" src="scripts/conteudos.js"></script></body></html>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Lirionor Nascimento Guimarães">
+    <meta name="description" content="Biblioteca com 15 aulas de HTML, CSS e JavaScript; use filtros, favoritos e janelas modais.">
+    <meta name="theme-color" content="#123650">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="WebAprender">
+    <meta property="og:title" content="Conteúdos | WebAprender">
+    <meta property="og:description" content="Biblioteca com 15 aulas de HTML, CSS e JavaScript; use filtros, favoritos e janelas modais.">
+    <meta property="og:url" content="https://lirionorng-hash.github.io/wdd231/final/conteudos.html">
+    <meta property="og:image" content="https://lirionorng-hash.github.io/wdd231/final/imagens/hero.svg">
+    <link rel="canonical" href="https://lirionorng-hash.github.io/wdd231/final/conteudos.html">
+    <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos/site.css">
+    <title>Conteúdos | WebAprender</title>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="container head-row">
+        <a class="brand" href="index.html" aria-label="WebAprender, página inicial">
+          <img src="imagens/logo.svg" alt="" width="46" height="46">
+          <span>Web<span class="brand-highlight">Aprender</span><small>Aprenda no seu ritmo</small></span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button>
+        <nav class="nav" id="site-nav" aria-label="Navegação principal">
+          <a href="index.html">Início</a>
+          <a href="conteudos.html" aria-current="page">Conteúdos</a>
+          <a href="videos.html">Vídeos</a>
+          <a href="pratique.html">Pratique</a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="page-heading">
+        <div class="container">
+          <span class="eyebrow dark">BIBLIOTECA WEB</span>
+          <h1>Conteúdos para aprender</h1>
+          <p>Pesquise, filtre por tecnologia, abra os detalhes e guarde suas aulas favoritas para consultar depois.</p>
+        </div>
+      </section>
+      <section class="container section">
+        <div class="filters" aria-label="Filtros do catálogo">
+          <label class="field" for="busca">
+            Pesquisar conteúdo
+            <input id="busca" type="search" placeholder="Ex.: flexbox">
+          </label>
+          <label class="field" for="categoria">
+            Tecnologia
+            <select id="categoria">
+              <option value="todas">Todas as tecnologias</option>
+              <option value="HTML">HTML</option>
+              <option value="CSS">CSS</option>
+              <option value="JavaScript">JavaScript</option>
+            </select>
+          </label>
+          <label class="field" for="somente-favoritos">
+            Minha seleção
+            <select id="somente-favoritos">
+              <option value="nao">Todos os conteúdos</option>
+              <option value="sim">Somente favoritos</option>
+            </select>
+          </label>
+        </div>
+        <p id="contador" role="status" aria-live="polite">Carregando a biblioteca...</p>
+        <div class="cards" id="lista-aulas" aria-live="polite">
+          <p>Carregando...</p>
+        </div>
+      </section>
+      <dialog id="aula-dialog" aria-labelledby="dialog-title">
+        <div class="dialog-row">
+          <button class="button secondary" type="button" id="dialog-close" aria-label="Fechar detalhes">Fechar ×</button>
+        </div>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-info"></p>
+        <p id="dialog-text"></p>
+        <h3>Dica para praticar</h3>
+        <p id="dialog-tip"></p>
+      </dialog>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>WebAprender</strong>
+          <p>Guia Interativo de Programação Web · Projeto acadêmico WDD 231</p>
+          <p class="small">© <span id="year"></span> · Última atualização: <span id="modified"></span></p>
+        </div>
+        <div>
+          <strong>Explore</strong>
+          <a href="conteudos.html">Conteúdos</a>
+          <a href="videos.html">Vídeos</a>
+          <a href="pratique.html">Pratique</a>
+          <a href="atribuicoes.html">Atribuições</a>
+          <a id="video-link" href="#" hidden target="_blank" rel="noopener noreferrer">Vídeo de demonstração</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="scripts/conteudos.js"></script>
+  </body>
+</html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Lirionor Nascimento Guimarães">
+    <meta name="description" content="Exercícios de HTML, CSS e JavaScript e formulário para planejar objetivos de estudo.">
+    <meta name="theme-color" content="#123650">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="WebAprender">
+    <meta property="og:title" content="Pratique | WebAprender">
+    <meta property="og:description" content="Exercícios de HTML, CSS e JavaScript e formulário para planejar objetivos de estudo.">
+    <meta property="og:url" content="https://lirionorng-hash.github.io/wdd231/final/pratique.html">
+    <meta property="og:image" content="https://lirionorng-hash.github.io/wdd231/final/imagens/hero.svg">
+    <link rel="canonical" href="https://lirionorng-hash.github.io/wdd231/final/pratique.html">
+    <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos/site.css">
+    <title>Pratique | WebAprender</title>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="container head-row">
+        <a class="brand" href="index.html" aria-label="WebAprender, página inicial">
+          <img src="imagens/logo.svg" alt="" width="46" height="46">
+          <span>Web<span class="brand-highlight">Aprender</span><small>Aprenda no seu ritmo</small></span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button>
+        <nav class="nav" id="site-nav" aria-label="Navegação principal">
+          <a href="index.html">Início</a>
+          <a href="conteudos.html">Conteúdos</a>
+          <a href="videos.html">Vídeos</a>
+          <a href="pratique.html" aria-current="page">Pratique</a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="page-heading">
+        <div class="container">
+          <span class="eyebrow dark">APRENDENDO NA PRÁTICA</span>
+          <h1>Pratique e planeje seus estudos</h1>
+          <p>Experimente três perguntas rápidas e registre sua próxima meta de aprendizado em um formulário.</p>
+        </div>
+      </section>
+      <section class="container section two-column">
+        <div>
+          <h2>Teste seus conhecimentos</h2>
+          <p>Escolha uma resposta para cada pergunta e confira a explicação imediatamente.</p>
+          <div class="quiz-list" id="quiz-list">
+            <article class="quiz-item">
+              <h3>1. Qual tecnologia organiza o conteúdo da página?</h3>
+              <div class="quiz-actions">
+                <button type="button" data-quiz="0" data-choice="HTML">HTML</button>
+                <button type="button" data-quiz="0" data-choice="CSS">CSS</button>
+                <button type="button" data-quiz="0" data-choice="JavaScript">JavaScript</button>
+              </div>
+              <p id="quiz-result-0" role="status" aria-live="polite"></p>
+            </article>
+            <article class="quiz-item">
+              <h3>2. Qual tecnologia controla cores e espaçamentos?</h3>
+              <div class="quiz-actions">
+                <button type="button" data-quiz="1" data-choice="HTML">HTML</button>
+                <button type="button" data-quiz="1" data-choice="CSS">CSS</button>
+                <button type="button" data-quiz="1" data-choice="JavaScript">JavaScript</button>
+              </div>
+              <p id="quiz-result-1" role="status" aria-live="polite"></p>
+            </article>
+            <article class="quiz-item">
+              <h3>3. Qual tecnologia responde ao clique em um botão?</h3>
+              <div class="quiz-actions">
+                <button type="button" data-quiz="2" data-choice="HTML">HTML</button>
+                <button type="button" data-quiz="2" data-choice="CSS">CSS</button>
+                <button type="button" data-quiz="2" data-choice="JavaScript">JavaScript</button>
+              </div>
+              <p id="quiz-result-2" role="status" aria-live="polite"></p>
+            </article>
+          </div>
+        </div>
+        <div>
+          <div class="form-panel">
+            <h2>Meu plano de estudos</h2>
+            <p>Escolha seu assunto e objetivo. Após enviar, suas respostas serão exibidas na página de confirmação. Nenhuma mensagem é enviada a um servidor.</p>
+            <form method="get" action="obrigado.html">
+              <label class="field" for="nome">
+                Seu nome
+                <input id="nome" name="nome" type="text" autocomplete="name" required minlength="2" maxlength="80">
+              </label>
+              <label class="field" for="email">
+                E-mail
+                <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+              </label>
+              <label class="field" for="assunto">
+                O que deseja estudar?
+                <select id="assunto" name="assunto" required>
+                  <option value="">Escolha um assunto</option>
+                  <option value="HTML">HTML</option>
+                  <option value="CSS">CSS</option>
+                  <option value="JavaScript">JavaScript</option>
+                </select>
+              </label>
+              <label class="field" for="mensagem">
+                Minha meta de aprendizado
+                <textarea id="mensagem" name="mensagem" rows="5" required minlength="10" maxlength="600" placeholder="Ex.: praticar formulários e publicar uma página responsiva"></textarea>
+              </label>
+              <button class="button form-submit" type="submit">Ver meu plano</button>
+            </form>
+            <p class="small notice">Seus dados serão mostrados apenas na URL e na página de confirmação. Evite informar dados sensíveis.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>WebAprender</strong>
+          <p>Guia Interativo de Programação Web · Projeto acadêmico WDD 231</p>
+          <p class="small">© <span id="year"></span> · Última atualização: <span id="modified"></span></p>
+        </div>
+        <div>
+          <strong>Explore</strong>
+          <a href="conteudos.html">Conteúdos</a>
+          <a href="videos.html">Vídeos</a>
+          <a href="pratique.html">Pratique</a>
+          <a href="atribuicoes.html">Atribuições</a>
+          <a id="video-link" href="#" hidden target="_blank" rel="noopener noreferrer">Vídeo de demonstração</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="scripts/pratique.js"></script>
+  </body>
+</html>

@@ -1,1 +1,78 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atribuições | WebAprender</title></head><body><main><h1>Atribuições e créditos</h1><p>Os textos educacionais e os SVGs deste exemplo foram criados para este material de apoio. Nenhuma biblioteca CSS/JS de terceiros foi utilizada.</p><p>As especificações de projeto são do curso WDD 231 (BYU–Idaho). O aluno deve revisar e assumir a autoria de sua versão final.</p><p><a href="index.html">Voltar ao site</a></p></main></body></html>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Lirionor Nascimento Guimarães">
+    <meta name="description" content="Créditos das ilustrações, referências conceituais e vídeos utilizados no projeto WebAprender.">
+    <meta name="theme-color" content="#123650">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="WebAprender">
+    <meta property="og:title" content="Atribuições | WebAprender">
+    <meta property="og:description" content="Créditos das ilustrações, referências conceituais e vídeos utilizados no projeto WebAprender.">
+    <meta property="og:url" content="https://lirionorng-hash.github.io/wdd231/final/atribuicoes.html">
+    <meta property="og:image" content="https://lirionorng-hash.github.io/wdd231/final/imagens/hero.svg">
+    <link rel="canonical" href="https://lirionorng-hash.github.io/wdd231/final/atribuicoes.html">
+    <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos/site.css">
+    <title>Atribuições | WebAprender</title>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="container head-row">
+        <a class="brand" href="index.html" aria-label="WebAprender, página inicial">
+          <img src="imagens/logo.svg" alt="" width="46" height="46">
+          <span>Web<span class="brand-highlight">Aprender</span><small>Aprenda no seu ritmo</small></span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button>
+        <nav class="nav" id="site-nav" aria-label="Navegação principal">
+          <a href="index.html">Início</a>
+          <a href="conteudos.html">Conteúdos</a>
+          <a href="videos.html">Vídeos</a>
+          <a href="pratique.html">Pratique</a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="container section">
+        <h1>Créditos e atribuições</h1>
+        <p>O WebAprender foi desenvolvido como projeto acadêmico individual da disciplina WDD 231, com HTML, CSS e JavaScript próprios.</p>
+        <h2>Textos e dados</h2>
+        <p>As descrições, as dicas, os exemplos e o catálogo de quinze conteúdos foram redigidos para fins didáticos neste projeto. O arquivo <code>dados/conteudos.json</code> fornece os dados apresentados na biblioteca.</p>
+        <h2>Ilustrações e marca</h2>
+        <p>O logotipo e as ilustrações vetoriais presentes neste site foram criados especificamente para o projeto e armazenados em <code>imagens/</code>. Não há uso de bibliotecas CSS ou de frameworks de terceiros.</p>
+        <h2>Vídeos</h2>
+        <p>Os três vídeos apresentados na página <a href="videos.html">Vídeos</a> são de autoria da Smile and Learn e aparecem por meio do player incorporado do YouTube (domínio youtube-nocookie.com). O conteúdo, as imagens e o áudio pertencem aos seus autores: este site apenas os incorpora, sem baixar nem redistribuir os arquivos.</p>
+        <ul class="lista-creditos">
+          <li><a href="https://www.youtube.com/watch?v=Cd-hGqvvJhU" target="_blank" rel="noopener noreferrer">Vocabulário de tecnologia para crianças</a> — Smile and Learn - Português.</li>
+          <li><a href="https://www.youtube.com/watch?v=SoIpR-kbRcA" target="_blank" rel="noopener noreferrer">Uso responsável da tecnologia</a> — Smile and Learn - Português.</li>
+          <li><a href="https://www.youtube.com/watch?v=xRWcW0RtYjY" target="_blank" rel="noopener noreferrer">O que são as fake news?</a> — Smile and Learn - Português.</li>
+        </ul>
+        <p>Canal oficial: <a href="https://www.youtube.com/@SmileandLearn-Portugu%C3%AAs" target="_blank" rel="noopener noreferrer">Smile and Learn - Português</a> no YouTube.</p>
+        <h2>Referências conceituais</h2>
+        <p>As tecnologias explicadas incluem HTML, CSS e JavaScript. Para estudar esses assuntos com documentação de referência, consulte <a href="https://developer.mozilla.org/pt-BR/docs/Web" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>.</p>
+        <p><a href="index.html">Voltar ao início</a></p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>WebAprender</strong>
+          <p>Guia Interativo de Programação Web · Projeto acadêmico WDD 231</p>
+          <p class="small">© <span id="year"></span> · Última atualização: <span id="modified"></span></p>
+        </div>
+        <div>
+          <strong>Explore</strong>
+          <a href="conteudos.html">Conteúdos</a>
+          <a href="videos.html">Vídeos</a>
+          <a href="pratique.html">Pratique</a>
+          <a href="atribuicoes.html">Atribuições</a>
+          <a id="video-link" href="#" hidden target="_blank" rel="noopener noreferrer">Vídeo de demonstração</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="scripts/comum.js"></script>
+  </body>
+</html>

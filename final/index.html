@@ -1,1 +1,144 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Início | WebAprender</title><meta name="description" content="Guia introdutório de HTML, CSS e JavaScript com conteúdos acessíveis e recursos interativos."><meta name="author" content="Lirionor Nascimento Guimaraes"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Início | WebAprender"><meta property="og:description" content="Guia introdutório de HTML, CSS e JavaScript com conteúdos acessíveis e recursos interativos."><meta property="og:image" content="images/tema-01.svg"><link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles/site.css"></head><body><a href="#conteudo" class="skip">Ir para conteúdo</a><header><nav aria-label="Navegação principal"><a class="brand" href="index.html">Web<span>Aprender</span></a><button id="menu" class="menu" type="button" aria-controls="navlinks" aria-expanded="false">☰ Menu</button><ul class="navlinks" id="navlinks"><li><a href="index.html" aria-current="page">Início</a></li><li><a href="conteudos.html">Conteúdos</a></li><li><a href="pratica.html">Pratique</a></li></ul></nav></header><main id="conteudo"><section class="hero"><div class="eyebrow">Aprenda no seu ritmo</div><h1>Comece a construir páginas para a web</h1><p>O WebAprender reúne 15 conteúdos introdutórios de HTML, CSS e JavaScript em um guia organizado para quem está começando.</p><a class="button" href="conteudos.html">Explorar os 15 conteúdos</a></section><section><h2>Três áreas para explorar</h2><div class="cards"><article class="card"><img src="images/tema-01.svg" alt="Ilustração de código HTML" width="480" height="260"><div class="card-body"><h3>HTML</h3><p>Estruture páginas com significado, links, imagens e formulários.</p></div></article><article class="card"><img src="images/tema-06.svg" alt="Ilustração de código CSS" width="480" height="260" loading="lazy"><div class="card-body"><h3>CSS</h3><p>Crie layouts legíveis e responsivos usando regras de estilo.</p></div></article><article class="card"><img src="images/tema-11.svg" alt="Ilustração de JavaScript" width="480" height="260" loading="lazy"><div class="card-body"><h3>JavaScript</h3><p>Adicione interatividade e manipule dados no navegador.</p></div></article></div></section><section><h2>Como usar este site?</h2><p>Leia os resumos na área de conteúdos, use filtros de categoria e nível, abra os detalhes e guarde seus favoritos. Depois, acesse a página Pratique e registre seu plano de estudos.</p><a class="button" href="pratica.html">Montar meu plano</a></section></main><footer><div><p>© <span id="ano"></span> WebAprender • Projeto individual WDD 231</p><p><a href="atribuicoes.html">Atribuições e créditos</a> · <a href="https://github.com/lirionorng-hash/wdd231">Repositório do curso</a></p><p><strong>Vídeo de demonstração:</strong> este link deve ser adicionado pelo estudante após gravar e publicar o vídeo exigido na S06.</p></div></footer><script type="module" src="scripts/common.js"></script></body></html>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Lirionor Nascimento Guimarães">
+    <meta name="description" content="Guia para iniciantes: aprenda HTML, CSS e JavaScript com conteúdos curtos e práticas simples.">
+    <meta name="theme-color" content="#123650">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="WebAprender">
+    <meta property="og:title" content="Início | WebAprender">
+    <meta property="og:description" content="Guia para iniciantes: aprenda HTML, CSS e JavaScript com conteúdos curtos e práticas simples.">
+    <meta property="og:url" content="https://lirionorng-hash.github.io/wdd231/final/index.html">
+    <meta property="og:image" content="https://lirionorng-hash.github.io/wdd231/final/imagens/hero.svg">
+    <link rel="canonical" href="https://lirionorng-hash.github.io/wdd231/final/index.html">
+    <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos/site.css">
+    <title>Início | WebAprender</title>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="container head-row">
+        <a class="brand" href="index.html" aria-label="WebAprender, página inicial">
+          <img src="imagens/logo.svg" alt="" width="46" height="46">
+          <span>Web<span class="brand-highlight">Aprender</span><small>Aprenda no seu ritmo</small></span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button>
+        <nav class="nav" id="site-nav" aria-label="Navegação principal">
+          <a href="index.html" aria-current="page">Início</a>
+          <a href="conteudos.html">Conteúdos</a>
+          <a href="videos.html">Vídeos</a>
+          <a href="pratique.html">Pratique</a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="hero">
+        <div class="container hero-wrap">
+          <div>
+            <span class="eyebrow">GUIA DE ESTUDOS PARA INICIANTES</span>
+            <h1>Aprenda a criar páginas web, um passo de cada vez.</h1>
+            <p>Conheça os conceitos básicos de HTML, CSS e JavaScript com explicações diretas, dicas práticas e conteúdos que você pode salvar para estudar depois.</p>
+            <div class="hero-actions">
+              <a class="button button-light" href="conteudos.html">Explorar 15 conteúdos</a>
+              <a class="button button-outline-light" href="pratique.html">Montar meu plano</a>
+            </div>
+          </div>
+          <img src="imagens/hero.svg" alt="Ilustração de uma janela de navegador com elementos de HTML, CSS e JavaScript" width="480" height="320" fetchpriority="high">
+        </div>
+      </section>
+      <section class="container section">
+        <div class="section-heading">
+          <span class="eyebrow dark">TRÊS PASSOS PARA COMEÇAR</span>
+          <h2>O que você vai aprender?</h2>
+          <p>Os três pilares do desenvolvimento frontend se complementam na construção de um site.</p>
+        </div>
+        <div class="cards areas">
+          <article class="card">
+            <span class="number">01</span>
+            <h3>HTML</h3>
+            <p>Organize títulos, parágrafos, imagens e formulários com uma estrutura clara e semântica.</p>
+          </article>
+          <article class="card">
+            <span class="number">02</span>
+            <h3>CSS</h3>
+            <p>Defina cores, espaçamentos e layouts que se adaptam ao tamanho das telas.</p>
+          </article>
+          <article class="card">
+            <span class="number">03</span>
+            <h3>JavaScript</h3>
+            <p>Crie interações, processe informações e personalize a experiência do visitante.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section feature-section">
+        <div class="container feature-grid">
+          <img src="imagens/learning.svg" alt="Ilustração dos elementos usados para aprender programação web" width="320" height="180" loading="lazy">
+          <div>
+            <span class="eyebrow dark">ESTUDE DO SEU JEITO</span>
+            <h2>Conteúdos curtos para praticar</h2>
+            <p>Escolha assuntos, descubra dicas em uma janela de detalhes e marque os que deseja revisar. Seus favoritos ficam salvos neste navegador.</p>
+            <a class="button" href="conteudos.html">Abrir biblioteca de conteúdos</a>
+          </div>
+        </div>
+      </section>
+      <section class="container section">
+        <div class="feature-grid">
+          <div>
+            <span class="eyebrow dark">TAMBÉM EM VÍDEO</span>
+            <h2>Aprender também com vídeos</h2>
+            <p>Três animações curtas da Smile and Learn explicam tecnologia, uso responsável da internet e fake news. São um bom aquecimento antes de escrever a primeira linha de código.</p>
+            <ul class="video-mini">
+              <li>Vocabulário de tecnologia</li>
+              <li>Uso responsável da tecnologia</li>
+              <li>O que são as fake news?</li>
+            </ul>
+            <a class="button" href="videos.html">Ver os três vídeos</a>
+          </div>
+          <img src="imagens/video.svg" alt="Ilustração de uma tela de vídeo com botão de reprodução e cartões de aula" width="480" height="320" loading="lazy">
+        </div>
+      </section>
+      <section class="container section">
+        <div class="section-heading">
+          <span class="eyebrow dark">SUGESTÕES DE INÍCIO</span>
+          <h2>Três conteúdos para começar</h2>
+          <p>Estes cartões são carregados de um arquivo JSON por meio de uma requisição assíncrona.</p>
+        </div>
+        <div class="cards" id="destaques" aria-live="polite">
+          <p>Carregando sugestões...</p>
+        </div>
+      </section>
+      <dialog id="aula-dialog" aria-labelledby="dialog-title">
+        <div class="dialog-row">
+          <button class="button secondary" type="button" id="dialog-close" aria-label="Fechar detalhes">Fechar ×</button>
+        </div>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-info"></p>
+        <p id="dialog-text"></p>
+        <h3>Dica para praticar</h3>
+        <p id="dialog-tip"></p>
+      </dialog>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>WebAprender</strong>
+          <p>Guia Interativo de Programação Web · Projeto acadêmico WDD 231</p>
+          <p class="small">© <span id="year"></span> · Última atualização: <span id="modified"></span></p>
+        </div>
+        <div>
+          <strong>Explore</strong>
+          <a href="conteudos.html">Conteúdos</a>
+          <a href="videos.html">Vídeos</a>
+          <a href="pratique.html">Pratique</a>
+          <a href="atribuicoes.html">Atribuições</a>
+          <a id="video-link" href="#" hidden target="_blank" rel="noopener noreferrer">Vídeo de demonstração</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="scripts/home.js"></script>
+  </body>
+</html>
