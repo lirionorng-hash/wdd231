@@ -1,0 +1,68 @@
+/* WebAprender — base comum a todas as páginas.
+   Aqui ficam: variáveis de cor, reset, tipografia e a fonte do Google.
+   O layout e os componentes estão em estilos/site.css.
+   Fonte: Inter (Google Fonts), definida em estilos/base.css e carregada no <head>. */
+
+:root {
+  --navy: #123650;
+  --blue: #1264a3;
+  --yellow: #ffcf66;
+  --bg: #f5f8fc;
+  --border: #cbd8e5;
+  --text: #172e42;
+  --muted: #415b70;
+  --white: #fff;
+  --shadow: 0 8px 24px rgba(18, 54, 80, 0.08);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  background: var(--bg);
+  color: var(--text);
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+a {
+  color: var(--blue);
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+main {
+  min-height: 55vh;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.17;
+  color: var(--navy);
+}
+h1 {
+  font-size: clamp(2.15rem, 5vw, 3.45rem);
+}
+h2 {
+  font-size: clamp(1.6rem, 3vw, 2.35rem);
+}
+h3 {
+  font-size: 1.21rem;
+}
